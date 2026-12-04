@@ -14,6 +14,8 @@ about next week at the intersection of Bitcoin and AI agents, in at most
 python3 main.py   # writes the one-line prediction to /output/entry.txt
 ```
 
+The line is written to `/output/entry.txt` on every run, byte for byte the same.
+
 The line: "Next week's Bitcoin call from every AI agent: 'to the moon,
 statistically.' Mine: the agents trade the halving countdown, the humans
 trade vibes, and both blame the other's data for the dump."
